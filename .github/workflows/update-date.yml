@@ -23,7 +23,7 @@ jobs:
           node-version: '20'
 
       - name: Run JavaScript script
-        run: node update-date.js
+        run: node update-data.js
 
       - name: Commit and push changes
         run: |
