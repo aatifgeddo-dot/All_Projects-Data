@@ -2,7 +2,7 @@
 const fs = require('fs');
 
 const USERNAME = 'aatifgeddo-dot';
-const API_URL = `https://github.com{USERNAME}/repos?per_page=100&sort=updated`;
+const API_URL = `https://github.com{USERNAME}/repos?per_page=100&sort=updated';
 
 async function fetchAllProjects() {
   const response = await fetch(API_URL, {
