@@ -1,9 +1,4 @@
-ibrahim adam
-	
-09:11 (0 minutes ago)
-	
-	
-to me
+
 name: Update Projects Data JSON
 
 on:
