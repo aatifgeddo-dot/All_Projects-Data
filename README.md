@@ -1,5 +1,5 @@
 # All_Projects-Data
-roject_Name,Category,Technologies,Data_File_Included,Status
+Project_Name,Category,Technologies,Data_File_Included,Status
 Website-Renass-Trockenbau,Business Website,HTML CSS Python,renass_projects.csv,Completed
 Renass-Trockenbau-Manager,Management Tool,HTML CSS JS SQL,projects_table.csv,Completed
 Trockenbau-Calculator,Construction App,HTML CSS Python,trockenbau_materials.csv,Completed
