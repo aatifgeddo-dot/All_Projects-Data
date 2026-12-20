@@ -1,9 +1,4 @@
-ibrahim adam
-	
-09:01 (0 minutes ago)
-	
-	
-to me
+
 const fs = require('fs');
 
 const USERNAME = 'aatifgeddo-dot';
